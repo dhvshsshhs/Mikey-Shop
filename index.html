@@ -1,0 +1,22 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>MIKEY SHOP | شحن وكروت CrossFire</title><meta name="description" content="متجر كروت وشحن ZP للعبة CrossFire، والطلب عبر واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="logo" href="#"><i></i>MIKEY <b>SHOP</b></a><nav><a href="#products">المنتجات</a><a href="#how">كيف تطلب</a><a href="#faq">الأسئلة</a></nav><button class="btn" id="openCart">السلة <span id="count">0</span></button></header>
+<main>
+<section class="hero"><div><h1>ذخيرتك جاهزة.<br>اشحن وارجع للمعركة.</h1><p id="tagline"></p><a class="btn" href="#products">تصفح الكروت</a></div>
+<div class="stage" aria-hidden="true"><div class="card big tilt"><small>MIKEY SHOP</small><strong>ZP</strong><span>CrossFire</span></div></div></section>
+<section><h2 id="bestTitle">الأكثر مبيعًا</h2><div class="grid" id="best"></div></section>
+<section id="products"><h2>كل الكروت</h2><p class="muted">الأسعار والقيم المعروضة تجريبية إلى أن يحددها المتجر.</p><div class="grid" id="all"></div></section>
+<section><h2>لماذا MIKEY SHOP</h2><div class="cols"><div><h3>بدون كلمة مرور</h3><p>لا نطلب كلمة مرور حسابك في اللعبة أبدًا.</p></div><div><h3>سعر واضح</h3><p>ترى إجمالي طلبك كاملًا قبل إرساله.</p></div><div><h3>تواصل مباشر</h3><p>تتفق على الدفع والتسليم مع المتجر على واتساب.</p></div></div></section>
+<section id="how"><h2>كيف تطلب</h2><ol class="cols"><li>أضف الكروت إلى السلة.</li><li>راجع الطلب واضغط إرسال عبر واتساب.</li><li>اتفق على الدفع والتسليم في المحادثة.</li></ol></section>
+<section id="faq"><h2>الأسئلة الشائعة</h2>
+<details><summary>هل يوجد دفع داخل الموقع؟</summary><p>لا. يتم الاتفاق على الدفع يدويًا عبر واتساب.</p></details>
+<details><summary>هل تحتاجون كلمة مرور حسابي؟</summary><p>لا، ولا ترسلها لأي شخص.</p></details>
+<details><summary>متى أستلم طلبي؟</summary><p>يحدد المتجر موعد التسليم معك في المحادثة.</p></details>
+<details><summary>هل أرسل الطلب يعني أنه تأكد؟</summary><p>الطلب يتأكد بعد رد المتجر عليك.</p></details></section>
+</main>
+<footer><p class="logo">MIKEY <b>SHOP</b></p><p><a id="wa" target="_blank" rel="noopener">واتساب: <bdi id="phone"></bdi></a></p><p class="muted">متجر مستقل غير تابع لناشر أو مطور لعبة CrossFire.</p></footer>
+<dialog id="cart"><div class="head"><h2>سلة المشتريات</h2><button class="x" id="closeCart" aria-label="إغلاق">✕</button></div><div id="items"></div>
+<div id="checkout"><p class="total">الإجمالي: <b id="total"></b></p><button class="btn wide" id="review">مراجعة الطلب</button>
+<div id="preview" hidden><pre id="msg"></pre><a class="btn wide" id="send" target="_blank" rel="noopener">إرسال الطلب عبر واتساب</a></div></div></dialog>
+<p id="toast" role="status"></p><script src="js/store.js"></script></body></html>

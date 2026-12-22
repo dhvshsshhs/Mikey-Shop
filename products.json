@@ -1,0 +1,63 @@
+{
+ "store": {
+  "name": "MIKEY SHOP",
+  "whatsapp": "201207931395",
+  "tagline": "كروت وشحن CrossFire بالجنيه المصري، وطلبك يصلنا على واتساب."
+ },
+ "products": [
+  {
+   "id": "p1",
+   "name": "كارت ZP تجريبي مجند",
+   "points": 1000,
+   "price": 100,
+   "image": "",
+   "available": true,
+   "best": false
+  },
+  {
+   "id": "p2",
+   "name": "كارت ZP تجريبي جندي",
+   "points": 2000,
+   "price": 200,
+   "image": "",
+   "available": true,
+   "best": true
+  },
+  {
+   "id": "p3",
+   "name": "كارت ZP تجريبي قناص",
+   "points": 5000,
+   "price": 500,
+   "image": "",
+   "available": true,
+   "best": true
+  },
+  {
+   "id": "p4",
+   "name": "كارت ZP تجريبي قائد",
+   "points": 10000,
+   "price": 1000,
+   "image": "",
+   "available": true,
+   "best": true
+  },
+  {
+   "id": "p5",
+   "name": "كارت ZP تجريبي نخبة",
+   "points": 20000,
+   "price": 2000,
+   "image": "",
+   "available": true,
+   "best": false
+  },
+  {
+   "id": "p6",
+   "name": "كارت ZP تجريبي أسطورة",
+   "points": 50000,
+   "price": 5000,
+   "image": "",
+   "available": false,
+   "best": false
+  }
+ ]
+}
